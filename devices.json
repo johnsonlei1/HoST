@@ -1,0 +1,52 @@
+{
+  "devices": [
+    {
+      "name": "Guardian Watch",
+      "type": "fall_detection",
+      "affordability": 4,
+      "cognitive_score": 5,
+      "physical_score": 4,
+      "battery_life": 3
+    },
+    {
+      "name": "SafeAlert Pro",
+      "type": "fall_detection",
+      "affordability": 2,
+      "cognitive_score": 3,
+      "physical_score": 5,
+      "battery_life": 5
+    },
+    {
+      "name": "MediTime Dispenser",
+      "type": "medication_dispenser",
+      "affordability": 3,
+      "cognitive_score": 4,
+      "physical_score": 2,
+      "battery_life": 4
+    },
+    {
+      "name": "PillMaster Elite",
+      "type": "medication_dispenser",
+      "affordability": 1,
+      "cognitive_score": 5,
+      "physical_score": 3,
+      "battery_life": 5
+    },
+    {
+      "name": "Echo Assistant",
+      "type": "voice_smart_home",
+      "affordability": 4,
+      "cognitive_score": 3,
+      "physical_score": 5,
+      "battery_life": 1
+    },
+    {
+      "name": "Smart Home Hub Pro",
+      "type": "voice_smart_home",
+      "affordability": 2,
+      "cognitive_score": 4,
+      "physical_score": 4,
+      "battery_life": 2
+    }
+  ]
+}
