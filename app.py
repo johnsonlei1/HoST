@@ -30,7 +30,7 @@ class DeviceRecommender:
             genai.configure(api_key=api_key)
         
         # Initialize the model
-        self.model = genai.GenerativeModel('gemini-2.0-flash')
+        self.model = genai.GenerativeModel('gemini-3-flash-preview')
     
     def load_devices(self) -> List[Dict[str, Any]]:
         """Load devices from JSON file"""
